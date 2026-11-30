@@ -1,3 +1,4 @@
+
 * {
   margin: 0;
   padding: 0;
@@ -5,20 +6,113 @@
 }
 
 body {
-  background: #101216;
+  background: #101116;
   color: #ffffff;
   font-family: Arial, sans-serif;
-  padding: 25px;
+  padding: 20px;
 }
 
-h1 {
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.logo {
   color: #e5b94f;
-  font-size: 32px;
-  letter-spacing: 2px;
+  font-size: 21px;
+  font-weight: bold;
+  letter-spacing: 1px;
 }
 
-p {
-  color: #a7a9b0;
-  margin-top: 15px;
-  font-size: 16px;
+.profile {
+  background: #20232b;
+  padding: 10px 14px;
+  border-radius: 12px;
+}
+
+.balance-card {
+  background: linear-gradient(135deg, #292a30, #191b22);
+  border: 1px solid #44404a;
+  border-radius: 20px;
+  padding: 22px;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.balance-label {
+  color: #a5a5ae;
+  font-size: 13px;
+}
+
+.balance {
+  color: #e9c15e;
+  font-size: 36px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.income {
+  color: #75d69a;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.character-area {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px 0;
+}
+
+.hamster {
+  width: 230px;
+  height: 230px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #39343b, #1a1b21);
+  border: 2px solid #a88742;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 125px;
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.12s;
+}
+
+.hamster:active {
+  transform: scale(0.94);
+}
+
+.tap-hint {
+  text-align: center;
+  color: #b6b6bf;
+  margin-bottom: 25px;
+}
+
+.section-title {
+  font-size: 19px;
+  margin-bottom: 14px;
+}
+
+.menu {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.menu-item {
+  background: #20232b;
+  border: 1px solid #343741;
+  border-radius: 15px;
+  padding: 20px 12px;
+  text-align: center;
+  font-size: 15px;
+}
+
+.menu-item span {
+  display: block;
+  font-size: 27px;
+  margin-bottom: 9px;
 }
