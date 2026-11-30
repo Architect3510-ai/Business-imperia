@@ -1,0 +1,44 @@
+let balance = 10000;
+let income = 0;
+
+const businesses = [
+  {
+    name: "Невеликий магазин",
+    price: 5000,
+    profit: 250,
+    owned: false
+  },
+  {
+    name: "Автомийка",
+    price: 15000,
+    profit: 750,
+    owned: false
+  },
+  {
+    name: "Супермаркет",
+    price: 50000,
+    profit: 2500,
+    owned: false
+  }
+];
+
+function buyBusiness(index) {
+  const business = businesses[index];
+
+  if (business.owned) return;
+
+  if (balance >= business.price) {
+    balance -= business.price;
+    business.owned = true;
+    income += business.profit;
+    updateGame();
+  }
+}
+
+function updateGame() {
+  document.getElementById("balance").textContent =
+    balance.toLocaleString("uk-UA") + " ₴";
+
+  document.getElementById("income").textContent =
+    income.toLocaleString("uk-UA") + " ₴/год";
+}
